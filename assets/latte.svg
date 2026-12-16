@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 676" width="624" height="676" font-family="monospace" font-size="20">
+<title>Xinoxi — fastfetch</title>
+<defs>
+<style>
+@keyframes flow { 0% { stop-color: #8839ef } 20% { stop-color: #1e66f5 } 40% { stop-color: #4c4f69 } 60% { stop-color: #1e66f5 } 80% { stop-color: #d20f39 } 100% { stop-color: #8839ef } }
+@media (prefers-reduced-motion: no-preference) {
+  stop { animation-name: flow; animation-duration: 10s;
+         animation-iteration-count: infinite; animation-timing-function: linear }
+}
+</style>
+<linearGradient id="wave" gradientUnits="userSpaceOnUse" x2="552">
+<stop offset="0.0" stop-color="#8839ef" style="animation-delay: 0.0s"/><stop offset="0.2" stop-color="#1e66f5" style="animation-delay: -2.0s"/><stop offset="0.4" stop-color="#4c4f69" style="animation-delay: -4.0s"/><stop offset="0.6" stop-color="#1e66f5" style="animation-delay: -6.0s"/><stop offset="0.8" stop-color="#d20f39" style="animation-delay: -8.0s"/><stop offset="1.0" stop-color="#8839ef" style="animation-delay: -10.0s"/>
+</linearGradient>
+</defs>
+<text x="36" y="28" fill="#1e66f5" font-weight="700">~</text>
+<path d="M64 15l6 7-6 7" fill="none" stroke="#8839ef" stroke-width="3"/>
+<text x="90" y="28" fill="#4c4f69" font-weight="400">fastfetch</text>
+<g transform="translate(36 52)">
+<clipPath id="word"><path transform="translate(0 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(12 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(24 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(60 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(72 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(84 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(108 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(120 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(132 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(156 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(168 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(180 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(192 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(240 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(252 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(264 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(300 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(312 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(324 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(336 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(348 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(360 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(372 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(408 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(420 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(432 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(468 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(480 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(492 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(516 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(528 0)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(540 0)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(0 20)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(12 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(24 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(36 20)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(48 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(60 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(72 20)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(84 20)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(108 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(120 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(132 20)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(156 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(168 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(180 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(192 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(204 20)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(240 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(252 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(264 20)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(288 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(300 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(312 20)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(324 20)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(336 20)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(348 20)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(360 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(372 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(384 20)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(408 20)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(420 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(432 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(444 20)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(456 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(468 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(480 20)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(492 20)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(516 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(528 20)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(540 20)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(12 40)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(24 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(36 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(48 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(60 40)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(72 40)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(108 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(120 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(132 40)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(156 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(168 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(180 40)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(192 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(204 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(216 40)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(240 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(252 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(264 40)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(288 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(300 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(312 40)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(360 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(372 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(384 40)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(420 40)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(432 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(444 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(456 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(468 40)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(480 40)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(516 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(528 40)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(540 40)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(12 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(24 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(36 60)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(48 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(60 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(72 60)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(108 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(120 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(132 60)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(156 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(168 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(180 60)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(192 60)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(204 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(216 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(228 60)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(240 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(252 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(264 60)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(288 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(300 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(312 60)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(360 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(372 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(384 60)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(420 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(432 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(444 60)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(456 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(468 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(480 60)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(516 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(528 60)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(540 60)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(0 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(12 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(24 80)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(36 80)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(60 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(72 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(84 80)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(108 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(120 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(132 80)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(156 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(168 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(180 80)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(204 80)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(216 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(228 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(240 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(252 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(264 80)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(288 80)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(300 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(312 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(324 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(336 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(348 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(360 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(372 80)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(384 80)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(408 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(420 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(432 80)" d="M0 0m12 7H3v13h2V9h7Zm0 5H8v8h2v-6h2Z"/>
+<path transform="translate(444 80)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(468 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(480 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(492 80)" d="M0 0m0 7h10v13H8V9H0Zm0 5h5v8H3V14H0Z"/>
+<path transform="translate(516 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(528 80)" d="M0 0h12v20h-12Z"/>
+<path transform="translate(540 80)" d="M0 0m3 0h2v20H3Zm5 0h2v20H8Z"/>
+<path transform="translate(0 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(12 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(24 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(60 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(72 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(84 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(108 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(120 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(132 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(156 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(168 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(180 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(216 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(228 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(240 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(252 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(264 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(300 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(312 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(324 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(336 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(348 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(360 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(372 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(408 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(420 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(432 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(468 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(480 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(492 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/>
+<path transform="translate(516 100)" d="M0 0m3 0v14h9v-2H5V0Zm5 0v9h4V7h-2V0Z"/>
+<path transform="translate(528 100)" d="M0 0m0 7h12v2H0Zm0 5h12v2H0Z"/>
+<path transform="translate(540 100)" d="M0 0m10 0v14H0v-2h8V0ZM5 0v9H0V7h3V0Z"/></clipPath>
+<rect width="552" height="120" fill="url(#wave)" clip-path="url(#word)"/></g>
+<path d="M48 209V184m-8 8 8-8 8 8" stroke="#8839ef" stroke-width="2.5" fill="none"/>
+<text x="72" y="208" fill="#8839ef" font-weight="700">Hostname</text>
+<text x="190" y="208" fill="#4c4f69" font-weight="400">Xinoxi</text>
+<path d="M292 201H588" stroke="#bcc0cc" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="36" y="248" fill="#1e66f5" font-weight="700">Status</text>
+<text x="224" y="248" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="248" fill="#4c4f69" font-weight="400">alive</text>
+<text x="36" y="279" fill="#1e66f5" font-weight="700">OS</text>
+<text x="224" y="279" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="279" fill="#4c4f69" font-weight="400">Arch Linux / FreeBSD / NixOS</text>
+<text x="36" y="310" fill="#1e66f5" font-weight="700">Shell</text>
+<text x="224" y="310" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="310" fill="#4c4f69" font-weight="400">zsh</text>
+<text x="36" y="341" fill="#1e66f5" font-weight="700">WM</text>
+<text x="224" y="341" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="341" fill="#4c4f69" font-weight="400">Hyprland</text>
+<text x="36" y="372" fill="#1e66f5" font-weight="700">Architecture</text>
+<text x="224" y="372" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="372" fill="#4c4f69" font-weight="400">Human (experimental)</text>
+<text x="36" y="415" fill="#8839ef" font-weight="700">Interests</text>
+<text x="224" y="415" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="415" fill="#4c4f69" font-weight="400">Unix, Firmware, Open Source</text>
+<text x="36" y="446" fill="#8839ef" font-weight="700">Projects</text>
+<text x="224" y="446" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="446" fill="#4c4f69" font-weight="400">Homepage, Coreboot</text>
+<text x="36" y="477" fill="#8839ef" font-weight="700">AI Coprocessors</text>
+<text x="224" y="477" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="477" fill="#4c4f69" font-weight="400">Codex, Claude</text>
+<text x="36" y="508" fill="#8839ef" font-weight="700">Dependencies</text>
+<text x="224" y="508" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="508" fill="#4c4f69" font-weight="400">Music, Curiosity</text>
+<text x="36" y="551" fill="#4c4f69" font-weight="700">Build Status</text>
+<text x="224" y="551" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="551" fill="#4c4f69" font-weight="400">Work in progress</text>
+<text x="36" y="582" fill="#4c4f69" font-weight="700">Telemetry</text>
+<text x="224" y="582" fill="#5c5f77" font-weight="400">:</text>
+<text x="246" y="582" fill="#4c4f69" font-weight="400">Disabled</text>
+<rect x="36" y="625" width="69" height="23" fill="#5c5f77"/>
+<rect x="105" y="625" width="69" height="23" fill="#d20f39"/>
+<rect x="174" y="625" width="69" height="23" fill="#fe640b"/>
+<rect x="243" y="625" width="69" height="23" fill="#df8e1d"/>
+<rect x="312" y="625" width="69" height="23" fill="#40a02b"/>
+<rect x="381" y="625" width="69" height="23" fill="#179299"/>
+<rect x="450" y="625" width="69" height="23" fill="#1e66f5"/>
+<rect x="519" y="625" width="69" height="23" fill="#8839ef"/>
+</svg>
