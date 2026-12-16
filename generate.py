@@ -9,11 +9,11 @@ PALETTES = {
     "latte": "4c4f69 5c5f77 bcc0cc 8839ef 1e66f5 179299 ea76cb 40a02b fe640b df8e1d d20f39",
 }
 GROUPS = [
-    [("Status", "alive"), ("OS", "Arch Linux / FreeBSD / NixOS"),
-     ("Shell", "zsh"), ("WM", "Hyprland"), ("Architecture", "Human (experimental)")],
-    [("Interests", "Unix, Firmware, Open Source"), ("Projects", "Homepage, Coreboot"),
-     ("AI Coprocessors", "Codex, Claude"), ("Dependencies", "Music, Curiosity")],
-    [("Build Status", "Work in progress"), ("Telemetry", "Disabled")],
+    [("[+] Status", "alive"), ("[*] OS", "Arch Linux / FreeBSD / NixOS"),
+     ("[>] Shell", "zsh"), ("[#] WM", "Hyprland"), ("[=] Architecture", "Human (experimental)")],
+    [("[~] Interests", "Unix, Firmware, Open Source"), ("[@] Projects", "Homepage, Coreboot"),
+     ("[&] Dependencies", "Music, Curiosity")],
+    [("[%] Build Status", "Work in progress"), ("[-] Telemetry", "Disabled")],
 ]
 
 # Draw the glyphs on a 12 x 20 grid so font substitution cannot break the logo.
@@ -73,23 +73,23 @@ def render(theme):
     accent = teal if theme == "mocha" else text
     wave = [mauve, blue, teal, blue, pink] if theme == "mocha" else [mauve, blue, text, blue, red]
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 676" '
-        'width="624" height="676" font-family="monospace" font-size="20">',
-        '<title>Xinoxi — fastfetch</title>', gradient(wave),
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 645" '
+        'width="624" height="645" font-family="monospace" font-size="20">',
+        '<title>Xinoxi — xinofetch</title>', gradient(wave),
         label(36, 28, "~", blue, True), f'<path d="M64 15l6 7-6 7" fill="none" stroke="{mauve}" stroke-width="3"/>',
-        label(90, 28, "fastfetch", text),
+        label(90, 28, "xinofetch", text),
         '<g transform="translate(36 52)">',
         '<clipPath id="word">' + logo() + '</clipPath>',
         '<rect width="552" height="120" fill="url(#wave)" clip-path="url(#word)"/></g>',
-        f'<path d="M48 209V184m-8 8 8-8 8 8" stroke="{mauve}" stroke-width="2.5" fill="none"/>',
-        label(72, 208, "Hostname", mauve, True), label(190, 208, "Xinoxi", text),
-        f'<path d="M292 201H588" stroke="{rule}" stroke-width="2" stroke-dasharray="7 6"/>',
+        label(36, 208, "-| Hostname", mauve, True),
+        label(236, 208, ":", muted), label(258, 208, "xinoxi", text),
+        f'<path d="M350 201H588" stroke="{rule}" stroke-width="2" stroke-dasharray="7 6"/>',
     ]
     y = 248
     for group, color in zip(GROUPS, [blue, mauve, accent]):
         for key, value in group:
-            parts.extend([label(36, y, key, color, True), label(224, y, ":", muted),
-                          label(246, y, value, text)])
+            parts.extend([label(36, y, key, color, True), label(236, y, ":", muted),
+                          label(258, y, value, text)])
             y += 31
         y += 12
     for i, color in enumerate([muted, red, peach, yellow, green, teal, blue, mauve]):
